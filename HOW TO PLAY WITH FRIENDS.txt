@@ -1,0 +1,56 @@
+CO-OP HORROR TEST: playing with friends (2 to 4 players, Windows and Mac together)
+
+EACH TIME
+1. The host starts the game and clicks "Host a game".
+   If Windows Firewall asks, allow it, on private and public networks.
+2. The host presses Esc and copies the address marked "over the internet".
+3. Friends start the game, paste that address and click "Join a game".
+   Friends can join after the game has started. They need no account and nothing else installed.
+The address can change from day to day, so copy it again each time. Only give it to friends: there is no password.
+The game asks the host's router to let friends in, and takes that back when the host leaves.
+On the same Wi-Fi, use the address marked "same Wi-Fi or VPN" instead.
+
+IF THERE IS NO "OVER THE INTERNET" ADDRESS
+- "Your router didn't answer" or "wouldn't let friends in": on the router's own page, either turn on UPnP,
+  or forward UDP port 24570 to the host's PC. With the forward, friends join the host's public address
+  (search the web for "what is my IP").
+- "Your internet provider shares one address": that can't work from this home. Let another friend host, or:
+  the host makes a free account and a network at zerotier.com, friends install ZeroTier and join the network's ID
+  (no account needed), and the host approves them on the website. Then use the "same Wi-Fi or VPN" address that ZeroTier gave.
+  Tailscale works too, but everyone needs an account.
+
+IF A FRIEND CAN'T CONNECT
+- Did the host let the game through the firewall?
+- On Windows, is the host's home network set to Private? Settings, Network & Internet, Ethernet or Wi-Fi,
+  click the connection, Network profile: Private. On Public, Windows can block friends even though the address shows.
+- Does everyone have the same copy of the game?
+- Did they paste today's address?
+
+PLAYING
+Get all seven generators running. If everybody is dead at once, you lose. If you die, you come back after 15 seconds.
+WASD move, mouse look, Shift run, F torch, Esc menu
+E hide in a locker or under a desk, and get out again. Hold E to repair a generator.
+Space when the needle is inside the marked part. Miss, and everything on the floor hears it.
+V hold to talk on the walkie-talkie
+It can hear you talk. The real you, through your microphone. Whisper, or don't.
+
+TELL EVERYONE BEFORE YOU PLAY
+While a round is running, the host's game remembers a few short bits of what each player says, because the monster
+can play them back. They are kept in memory only, never saved to a file, and are gone when the round or the game ends.
+If somebody doesn't want that, they can untick "Microphone on" in the Esc menu.
+
+TALKING
+Your microphone is on while you are in a game. Friends near you hear you, quieter the further off they are.
+Hold V to reach everyone over the walkie-talkie.
+Wear headphones, or friends will hear themselves back through your speakers.
+Esc has the microphone settings: on or off, which one, how loud, and "Hear yourself" to check it.
+If the bar there never moves:
+- Windows: Settings, Privacy, Microphone, and let desktop apps use it.
+- Mac: System Settings, Privacy & Security, Microphone, and switch the game on. Then restart the game.
+
+ON A MAC, THE FIRST TIME
+1. Unzip CoopHorrorTest_Mac.zip and move the game to Applications.
+2. Open it. macOS says it can't check it, because it isn't registered with Apple. Close that message.
+3. Go to System Settings, Privacy & Security, scroll down and click "Open Anyway".
+4. Allow the microphone, and allow finding devices on the local network, if it asks.
+Everyone needs copies handed out at the same time, Windows or Mac.
