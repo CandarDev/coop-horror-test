@@ -1,4 +1,4 @@
-CO-OP HORROR TEST: playing with friends (2 to 4 players, Windows and Mac together)
+PROTOCOL NINE: playing with friends (2 to 4 players, Windows and Mac together)
 
 EACH TIME
 1. The host starts the game and clicks "Host a game".
@@ -27,12 +27,40 @@ IF A FRIEND CAN'T CONNECT
 - Did they paste today's address?
 
 PLAYING
-Get all seven generators running. If everybody is dead at once, you lose. If you die, you come back after 15 seconds.
+Everyone meets in a lobby. The board beside the switch says what you're about to play, and the host changes it with E:
+  Procedural Test Zone, or Chapter One.
+Pick who you are from the four people along the wall: Reporter, Intern, Guard or Prisoner.
+When you're all there, the host presses the switch.
+
+CHAPTER ONE
+Best with four. With fewer, the parts of whoever is missing are skipped.
+At first a line at the top says what your job wants from you, for a few seconds. Hold Tab to see it again. After that you're on your own, so talk to each other.
+Only people who have found a radio can use the walkie-talkie (V).
+Left mouse is what your role can do. The Reporter also has a recorder: R record, T play, G set it down.
+At the desk in the monitor room: A D camera, W S choose, E press, Q get up.
+If you die, you watch the others until they bring you back. If everybody dies, you start again from Protocol Nine.
+
+PROCEDURAL TEST ZONE
+The building is different every time, and bigger with more players.
+Get every generator running: 1 for one player, 3 for two, 5 for three, 7 for four.
+If you die, you come back after 15 seconds. If everybody is dead at once, you lose.
+
 WASD move, mouse look, Shift run, F torch, Esc menu
-E hide in a locker or under a desk, and get out again. Hold E to repair a generator.
-Space when the needle is inside the marked part. Miss, and everything on the floor hears it.
+A small E pops up in front of things you can use. Press it, or hold it until the ring round it is full.
+Hold Tab to see again what your job wants, or how many generators are done. In chapter one, Esc also lists what your role can do.
+Skill check: a tone, then a needle goes round. Press Space while it's in the white part. Orange is perfect.
 V hold to talk on the walkie-talkie
+You can hide in lockers that stand open and under desks with nothing beneath them.
 It can hear you talk. The real you, through your microphone. Whisper, or don't.
+
+A finished generator powers the rooms around it: doors with a green light can be locked, and E at the generator shows the cameras.
+Some doors drop shut behind you when you're being chased. Some are shut and have an alarm on them. And some rooms are a trap.
+There are smaller things too. They can't kill you, but they're loud.
+  Something standing with its face to the wall: leave it alone.
+  Something following you: shine your torch at it.
+  Something on your head: hold E, or have a friend do it.
+And there is somebody under a sheet. It only moves when nobody can see it, and in the dark you can't.
+  It won't kill you. If it reaches you, you wake up somewhere else, alone.
 
 TELL EVERYONE BEFORE YOU PLAY
 While a round is running, the host's game remembers a few short bits of what each player says, because the monster

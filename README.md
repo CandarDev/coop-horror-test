@@ -1,13 +1,17 @@
-# Co-op Horror Test
+# PROTOCOL NINE
 
-An early test of a horror game for 2 to 4 friends. Get seven generators running in the dark. Something is in there with you, and it can hear you talk.
+An early test of a co-op horror game for 2 to 4 friends.
 
 **[Download the newest version](https://github.com/CandarDev/coop-horror-test/releases/latest)**
 
 - Windows: `CoopHorrorTest.zip`
-- Mac: `CoopHorrorTest_Mac.zip`
+- Mac: `CoopHorrorTest_Mac.zip` (not yet tried on a real Mac)
 
 Everyone in a game needs the same version. Unzip it first, then run it.
+
+## What's in it
+- **Chapter One:** the Reporter, the Intern, the Guard and the Prisoner, on an ordinary day at the Hart Foundation. Pick who you are in the lobby. Best with four; it works with two or three.
+- **Procedural Test Zone:** a different building every time. Get the generators running in the dark. Something is in there with you, and it can hear you talk.
 
 ## Joining
 One person clicks "Host a game", presses Esc and sends their address to the others. Everyone else pastes it and clicks "Join a game". Wear headphones.
