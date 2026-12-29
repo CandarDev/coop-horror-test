@@ -36,7 +36,7 @@ CHAPTER ONE
 Best with four. With fewer, the parts of whoever is missing are skipped.
 At first a line at the top says what your job wants from you, for a few seconds. Hold Tab to see it again. After that you're on your own, so talk to each other.
 Only people who have found a radio can use the walkie-talkie (V).
-Left mouse is what your role can do. The Reporter also has a recorder: R record, T play, G set it down.
+Left mouse is what your role can do. The Reporter also has a recorder: R starts recording and R stops it (its red light blinks), T plays it back, G sets it down.
 At the desk in the monitor room: A D camera, W S choose, E press, Q get up.
 If you die, you watch the others until they bring you back. If everybody dies, you start again from Protocol Nine.
 
