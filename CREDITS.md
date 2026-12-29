@@ -34,7 +34,7 @@ Sounds: recordings from OpenGameArt, all CC0, layered in our Sound-Wright (`soun
 - wind1, by qubodup: https://opengameart.org/content/wind1
 
 Clothes, furniture, creatures and movement: ours. Hair, body and clothes shader: ours, from Tidewake.
-The four roles' clothes and faces, Subject 03 and chapter one's machines: ours too. The director on the tape is the author's own recording. The building's speakers are your own PC's built-in reading voice, until somebody records them.
+The four roles' clothes and faces, Subject 03 and chapter one's machines: ours too. The director on the tape is the author's own recording. The building's speakers are a made-up voice: Kokoro-82M, by hexgrad (https://huggingface.co/hexgrad/Kokoro-82M, Apache 2.0), on our own PC.
 
 Font: Inter, by the Inter Project Authors (https://github.com/rsms/inter), SIL Open Font License 1.1 (`art/fonts/OFL-1.1.txt`).
 The office murmur is made with MOSS-SoundEffect v2.0 (Apache 2.0) on our own PC. The desk phone, and how everything is layered: ours.
