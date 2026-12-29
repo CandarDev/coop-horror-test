@@ -1,4 +1,4 @@
-Sounds: recordings from OpenGameArt, all CC0, layered in our Sound-Wright (`sounds/protocol_nine/horror.py`):
+Sounds: recordings from OpenGameArt, all CC0, layered in our Sound-Wright (`sounds/protocol_nine/horror.py`, the footsteps in `steps.py`):
 - 75 CC0 breaking / falling / hit sfx, by frances: https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
 - Electricity Sound Effects, by ?: https://opengameart.org/content/electricity-sound-effects-0
 - Muffled Distant Explosion, by Cokabear: https://opengameart.org/content/muffled-distant-explosion
@@ -25,6 +25,7 @@ Sounds: recordings from OpenGameArt, all CC0, layered in our Sound-Wright (`soun
 - High pitch scream sounds(2), by looneybits: https://opengameart.org/content/high-pitch-scream-sounds2
 - Horror SFX, by Snabisch: https://opengameart.org/content/horror-sfx
 - 50 RPG sound effects, by Kenney: https://opengameart.org/content/50-rpg-sound-effects
+- Different steps on wood, stone, leaves, gravel and mud, by kdd: https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud
 - Mechanical Sounds, by CG Goldn: https://opengameart.org/content/mechanical-sounds
 - Monster Sound Pack, Volume 1, by LFA: https://opengameart.org/content/monster-sound-pack-volume-1
 - SFX - Circuit breaker, by Snabisch: https://opengameart.org/content/sfx-circuit-breaker
