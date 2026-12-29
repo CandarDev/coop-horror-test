@@ -1,6 +1,6 @@
 # PROTOCOL NINE
 
-An early test of a co-op horror game for 2 to 4 friends.
+An early test of a co-op horror game to play with friends: 2 to 4 in Chapter One, up to 8 in the Procedural Test Zone.
 
 **[Download the newest version](https://github.com/CandarDev/coop-horror-test/releases/latest)**
 
@@ -14,7 +14,7 @@ Everyone in a game needs the same version. Unzip it first, then run it.
 - **Procedural Test Zone:** a different building every time. Get the generators running in the dark. Something is in there with you, and it can hear you talk.
 
 ## Joining
-One person clicks "Host a game", presses Esc and sends their address to the others. Everyone else pastes it and clicks "Join a game". Wear headphones.
+One person picks a mode under "Host a game", presses Esc and sends their address to the others. Everyone else pastes it and clicks "Join a game". Wear headphones.
 
 The game isn't registered with Microsoft or Apple, so both will warn you the first time:
 - Windows: click "More info", then "Run anyway".

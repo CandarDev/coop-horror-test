@@ -1,7 +1,7 @@
-PROTOCOL NINE: playing with friends (2 to 4 players, Windows and Mac together)
+PROTOCOL NINE: playing with friends (Windows and Mac together; 2 to 4 players in Chapter One, up to 8 in the Procedural Test Zone)
 
 EACH TIME
-1. The host starts the game and clicks "Host a game".
+1. The host starts the game and, under "Host a game", clicks Chapter One or Procedural Test Zone.
    If Windows Firewall asks, allow it, on private and public networks.
 2. The host presses Esc and copies the address marked "over the internet".
 3. Friends start the game, paste that address and click "Join a game".
@@ -27,7 +27,7 @@ IF A FRIEND CAN'T CONNECT
 - Did they paste today's address?
 
 PLAYING
-Everyone meets in a lobby. The board beside the switch says what you're about to play, and the host changes it with E:
+Everyone meets in a lobby. The board beside the switch says what you're about to play, and the host can still change it with E (with more than four of you it stays on the Test Zone):
   Procedural Test Zone, or Chapter One.
 Pick who you are from the four people along the wall: Reporter, Intern, Guard or Prisoner.
 When you're all there, the host presses the switch.
@@ -35,14 +35,17 @@ When you're all there, the host presses the switch.
 CHAPTER ONE
 Best with four. With fewer, the parts of whoever is missing are skipped.
 At first a line at the top says what your job wants from you, for a few seconds. Hold Tab to see it again. After that you're on your own, so talk to each other.
+After the blackout a list at the top says what has to be done, never where. Hold Tab to see it clearly.
 Only people who have found a radio can use the walkie-talkie (V).
+The Intern's desk only broadcasts: everyone hears them, and they hear nobody until they get a radio.
 Left mouse is what your role can do. The Reporter also has a recorder: R starts recording and R stops it (its red light blinks), T plays it back, G sets it down.
 At the desk in the monitor room: A D camera, W S choose, E press, Q get up.
+A camera with no signal: press Space when the mark is in the light part, twice. The screen also has the last two digits of every code.
 If you die, you watch the others until they bring you back. If everybody dies, you start again from Protocol Nine.
 
 PROCEDURAL TEST ZONE
 The building is different every time, and bigger with more players.
-Get every generator running: 1 for one player, 3 for two, 5 for three, 7 for four.
+Get every generator running: 1 for one player and 2 more for each friend, so 7 for four and 15 for eight.
 If you die, you come back after 15 seconds. If everybody is dead at once, you lose.
 
 WASD move, mouse look, Shift run, F torch, Esc menu
